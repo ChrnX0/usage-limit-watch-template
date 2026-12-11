@@ -22,11 +22,12 @@ concurrency:
 
 jobs:
   watch:
-    if: github.repository != 'ChrnX0/claude-usage-watch-template'   # the template itself does not run; your copy does
+    # The template itself does not run; your copy does.
+    if: ${{ !contains(fromJSON('["ChrnX0/usage-limit-watch-template", "ChrnX0/claude-usage-watch-template"]'), github.repository) }}
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
-      - uses: ChrnX0/claude-usage-watch@v1.0.0
+      - uses: ChrnX0/usage-limit-watch@v1.0.0
         with:
           claude-code-oauth-token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           threshold: '90'                # percent

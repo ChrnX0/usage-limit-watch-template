@@ -24,7 +24,7 @@ That's it. When your usage crosses the threshold, an issue opens in your reposit
 
 ## More
 
-Options and examples (webhook, waking a Claude Code routine): **[ChrnX0/claude-usage-watch](https://github.com/ChrnX0/claude-usage-watch)**.
+Options and examples (webhook, waking a Claude Code routine): **[ChrnX0/usage-limit-watch](https://github.com/ChrnX0/usage-limit-watch)**.
 
 ---
 
